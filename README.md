@@ -94,6 +94,6 @@ I am seeking **local or international cybersecurity opportunities** where I can 
 
 ## 📫 **Let’s Connect**
 📍 Cape Town, South Africa (open to remote roles)  
-📧 jackylottering@gmail.com  
+📧 jackyslottering@gmail.com  
 🔗 LinkedIn:  www.linkedin.com/in/jacqueline-lottering-980635394
 🐙 GitHub: JacquelineLottering-wq  
