@@ -88,7 +88,7 @@ Stellenbosch University • 2008
 ---
 
 ## 🌍 **What I’m Looking For**
-I am seeking **remote international cybersecurity opportunities** where I can grow, contribute, and develop as a security professional. I bring discipline from my military background, commitment to learning, and a strong eye for risk management.
+I am seeking **local or international cybersecurity opportunities** where I can grow, contribute, and develop as a security professional. I bring discipline from my military background, commitment to learning, and a strong eye for risk management.
 
 ---
 
