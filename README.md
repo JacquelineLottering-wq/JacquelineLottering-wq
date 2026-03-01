@@ -50,4 +50,8 @@ I am currently preparing for the ISC2 Certified in Cybersecurity (CC) certificat
 - Security lab environments
 - Log analysis and alert review workflows
 
+## 🎯 What I’m Looking For
 
+I am seeking entry-level cybersecurity opportunities in SOC, GRC, or security analyst roles where I can contribute to security monitoring, risk reduction, and organizational security practices.
+
+I bring strong analytical thinking, structured documentation skills, and a risk-aware mindset from my safety and security background.
